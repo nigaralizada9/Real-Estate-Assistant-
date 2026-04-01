@@ -1,0 +1,13 @@
+.venv/
+venv/
+.env
+.idea/
+__pycache__/
+*.pyc
+
+chroma/
+vectorstore/
+*.faiss
+*.db
+*.sqlite3
+*.pkl
